@@ -6,12 +6,12 @@
   "https://raw.githubusercontent.com/ssrsub/ssr/master/v2ray": 125,
   "https://raw.githubusercontent.com/PuddinCat/BestClash/refs/heads/main/proxies.yaml": 14,
   "https://raw.githubusercontent.com/PuddinCat/BestClash/refs/heads/main/proxies.yaml (skipped)": 2,
-  "reachable": 584,
-  "filtered_unreachable": 41,
-  "udp_kept_unfiltered": 59,
+  "reachable": 554,
+  "filtered_unreachable": 44,
+  "udp_kept_unfiltered": 61,
   "unparsable_removed": 16,
   "total_raw": 864,
-  "unique": 584,
-  "clash_proxies": 574,
+  "unique": 554,
+  "clash_proxies": 544,
   "clash_skipped": 10
 }
